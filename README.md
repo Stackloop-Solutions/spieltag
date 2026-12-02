@@ -6,7 +6,7 @@ Projekt von Florian, Tim und Julian im Modul Fortgeschrittene Programmierung (HS
 
 ## Voraussetzungen
 
-- JDK 21
+- JDK 21 oder neuer (getestet mit 21 in GitHub Actions und lokal mit neueren Versionen). Das Aufgabenblatt nennt Java 25; der Code nutzt nur Sprachmittel bis Java 21 (Records, sealed interface, switch mit Pfeil) und läuft deshalb auch mit Java 25.
 - Git
 - Internetzugang beim ersten Start (Gradle lädt die Abhängigkeiten, darunter H2 und JUnit)
 
